@@ -23,9 +23,9 @@ python -m http.server 8787 --bind 127.0.0.1 --directory website
 
 ## 发布前需要更新的内容
 
-1. 在 Gitee 仓库 `thinkkkkkk/fangxiaotong` 的「发行版」新建版本标签，并上传 APK 附件（例如 `fangxiaotong-v1.3.6-android.apk`）。
+1. 在 Gitee 仓库 `thinkkkkkk/fangxiaotong` 的「发行版」新建版本标签，并上传 APK 附件（当前 v1.3.6 构建号 22 覆盖原 `fangxiaotong-v1.3.6-android.apk`）。
 2. 更新 `update.json` 的 `version`、`versionCode`、`apkUrl`、`size` 和 `sha256`；同时同步到 Gitee 仓库根目录的 `update.json`。
-3. 把 `index.html` 里 `#apkSize` 和 `#apkSha` 替换为最终 APK 的大小和 SHA-256；当前 v1.3.6 已填：60,322,878 字节 / `ABD94BFDD4FC12529621F1B072BBE2A569B7E8DBE8C2FD95427EFAD3893A80B3`。
+3. 把 `index.html` 里 `#apkSize` 和 `#apkSha` 替换为最终 APK 的大小和 SHA-256；当前 v1.3.6 已填：60,339,262 字节 / `A10F863001DEE7A914B225AC061C57733FB048AFFD3123C80D98AD6F4B541F03`。
 4. 如果版本号变化，同步更新页面上的 `v1.3.6` 和下载链接里的文件名。
 5. 把最终真机截图替换到 `website/assets/`：
    - `app-timetable.png`：本周课表（完整地点；状态栏通知小图标已清除、灵动岛为纯黑）
