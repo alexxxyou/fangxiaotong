@@ -16,17 +16,17 @@ python -m http.server 8787 --bind 127.0.0.1 --directory website
 
 - 国内主站（ReTiHe）：<https://fangxiaotong.rth1.xyz/>
 - GitHub Pages 备用：<https://alexxxyou.github.io/fangxiaotong/>（源仓库：<https://github.com/alexxxyou/fangxiaotong>）
-- APK 国内直链（Gitee Release）：<https://gitee.com/thinkkkkkk/fangxiaotong/releases/download/v1.3.2/fangxiaotong-v1.3.2-android.apk>
+- APK 国内直链（Gitee Release）：<https://gitee.com/thinkkkkkk/fangxiaotong/releases/download/v1.3.4/fangxiaotong-v1.3.4-android.apk>
 - 更新清单：<https://fangxiaotong.rth1.xyz/update.json>（Gitee 备用：<https://gitee.com/thinkkkkkk/fangxiaotong/raw/master/update.json>）
 
-页面不需要构建、不依赖 CDN、没有外部字体或脚本，直接部署整个 `website/` 目录即可。下载按钮直接指向 Gitee Release 附件；热铁盒只负责页面，不再存放 56 MB 的 APK。
+页面不需要构建、不依赖 CDN、没有外部字体或脚本，直接部署整个 `website/` 目录即可。下载按钮直接指向 Gitee Release 附件；热铁盒只负责页面，不再存放 57 MB 的 APK。
 
 ## 发布前需要更新的内容
 
-1. 在 Gitee 仓库 `thinkkkkkk/fangxiaotong` 的「发行版」新建版本标签，并上传 APK 附件（例如 `fangxiaotong-v1.3.2-android.apk`）。
+1. 在 Gitee 仓库 `thinkkkkkk/fangxiaotong` 的「发行版」新建版本标签，并上传 APK 附件（例如 `fangxiaotong-v1.3.4-android.apk`）。
 2. 更新 `update.json` 的 `version`、`versionCode`、`apkUrl`、`size` 和 `sha256`；同时同步到 Gitee 仓库根目录的 `update.json`。
-3. 把 `index.html` 里 `#apkSize` 和 `#apkSha` 替换为最终 APK 的大小和 SHA-256；当前 v1.3.2 已填：59,454,726 字节 / `6FD88B9754EA3D55493F012A6890D933613287DEBDAF0847B7984A4E227DADFF`。
-4. 如果版本号变化，同步更新页面上的 `v1.3.2` 和下载链接里的文件名。
+3. 把 `index.html` 里 `#apkSize` 和 `#apkSha` 替换为最终 APK 的大小和 SHA-256；当前 v1.3.4 已填：60,322,878 字节 / `358A3DF6EFB576BFFAF8997C640E02A4C9036A9FEF6CFBA332FD6A748A3A550F`。
+4. 如果版本号变化，同步更新页面上的 `v1.3.4` 和下载链接里的文件名。
 5. 把最终真机截图替换到 `website/assets/`：
    - `app-timetable.png`：本周课表（完整地点；状态栏通知小图标已清除、灵动岛为纯黑）
    - `app-homework.png`：学习通作业页（作业/随堂练习两个子栏目）
